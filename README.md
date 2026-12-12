@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/media/orbit.png" width="96" alt=""></p>
 <h1 align="center">Orbit</h1>
 <p align="center">See what’s filling your Mac and what grew since your last scan.</p>
-<p align="center"><a href="#install-from-source">Build on macOS 26+ (source only)</a> · <a href="docs/guide.md">User guide</a> · <a href="docs/guide.md#privacy-and-development">Privacy</a></p>
+<p align="center"><a href="#install-from-source">Build on macOS 26+ (source only)</a> · <a href="docs/guide.md">User guide</a> · <a href="docs/guide.md#privacy-and-development">Privacy</a> · <a href="LICENSE">MIT license</a></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/map-still.webp">
