@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>app.orbit.diskexplorer</string>
+    <key>CFBundleName</key><string>Orbit</string>
+    <key>CFBundleDisplayName</key><string>Orbit</string>
+    <key>CFBundleExecutable</key><string>Orbit</string>
+    <key>CFBundleIconFile</key><string>Orbit.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.7.0</string>
+    <key>CFBundleVersion</key><string>8</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Orbit measures disk space used by downloaded files.</string>
+    <key>NSDesktopFolderUsageDescription</key><string>Orbit measures disk space used by items on your desktop.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>Orbit measures disk space used by documents.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Orbit scans the drive you choose to show its disk usage.</string>
+</dict>
+</plist>

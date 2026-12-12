@@ -1,0 +1,15 @@
+#!/bin/bash
+# Orbit disk explorer launcher
+set -euo pipefail
+app="$HOME/Applications/Orbit.app"
+if [[ $# -eq 0 ]]; then
+    exec /usr/bin/open "$app"
+elif [[ $# -ne 1 || "$1" == --help || "$1" == -h ]]; then
+    echo 'Usage: orbit [folder]'
+    exit 0
+elif [[ ! -d "$1" ]]; then
+    echo 'Orbit needs a readable directory.' >&2
+    exit 1
+fi
+folder=$(cd -P -- "$1" && pwd -P)
+exec /usr/bin/open -n "$app" --args --folder "$folder"
